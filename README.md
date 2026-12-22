@@ -1,34 +1,41 @@
-# 🧬 Chronic Kidney Disease (CKD) – Exploratory Data Analysis
+# Chronic Kidney Disease — Exploratory Data Analysis
 
-## 📑 Overview
+An exploratory data analysis project using a public Chronic Kidney Disease dataset. The notebook examines clinical and laboratory variables, data quality, distributions, and relationships with the dataset's CKD label.
 
-This project presents an **Exploratory Data Analysis (EDA)** of a Chronic Kidney Disease (CKD) dataset. The goal is to analyze various clinical and biological attributes to understand patterns and anomalies that may be useful for early diagnosis and prediction of CKD.
+## Dataset features
 
-## 📂 File
+The dataset contains variables such as age, blood pressure, specific gravity, albumin, sugar, red blood cells, pus cells, haemoglobin, serum creatinine, diabetes, hypertension, and appetite.
 
-- `chronic_kidney_disease_EDA.ipynb`: Jupyter notebook with full EDA including preprocessing, visualizations, and insights.
+## Analysis workflow
 
-## 📊 Dataset
+- Inspect dataset dimensions, data types, and missingness.
+- Clean and preprocess inconsistent or missing values.
+- Explore univariate and bivariate distributions.
+- Visualise numerical variables and categorical relationships.
+- Examine correlations and patterns across the CKD label.
 
-The dataset contains information related to patient health including:
-- Age, blood pressure, specific gravity, albumin, sugar
-- Red blood cells, pus cells, hemoglobin, serum creatinine
-- Diabetes mellitus, hypertension, appetite, etc.
+## Main notebook
 
-> 📌 The dataset used in this notebook is publicly available and typically used for CKD classification research and education.
+- `chronic_kidney_disease_EDA.ipynb` — preprocessing, exploratory analysis, and visualisations.
 
-## 🔍 Key Explorations
+## Technology
 
-- Missing value analysis and imputation
-- Univariate and bivariate analysis
-- Correlation heatmaps
-- Boxplots, distribution plots
-- Feature distribution by CKD status
-- Insights and patterns discovered visually
+- Python
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Jupyter Notebook
 
-## 🛠️ Technologies Used
+## Reproduce the analysis
 
-- **Python**
-- **Pandas, NumPy** – Data handling
-- **Matplotlib, Seaborn** – Visualization
-- **Jupyter Notebook** – Interactive coding and visualization
+1. Clone the repository.
+2. Install Jupyter and the libraries listed above.
+3. Place the dataset in the path referenced by the notebook.
+4. Open and run `chronic_kidney_disease_EDA.ipynb` from top to bottom.
+
+## Important limitation
+
+This is an educational data-analysis project. Exploratory patterns do not establish causation, diagnose an individual, or demonstrate clinical predictive performance. Any clinical use would require rigorous validation, appropriate governance, and qualified medical review.
+
+## Author
+
+Janisha S · [GitHub](https://github.com/Janisha2005) · [LinkedIn](https://www.linkedin.com/in/s-janisha) · [Portfolio](https://janisha2005.github.io/Janisha-S-Portfolio/)
