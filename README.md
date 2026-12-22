@@ -32,6 +32,10 @@ The dataset contains variables such as age, blood pressure, specific gravity, al
 3. Place the dataset in the path referenced by the notebook.
 4. Open and run `chronic_kidney_disease_EDA.ipynb` from top to bottom.
 
+## Data preparation note
+
+The notebook uses complete-case analysis after removing columns with more than 20% missing values. In the saved notebook output, this retained 244 of 400 records (61%). This can introduce selection bias if missingness is systematic. The source dataset is not committed; place the authorised CSV at the path referenced in the notebook before running it.
+
 ## Important limitation
 
 This is an educational data-analysis project. Exploratory patterns do not establish causation, diagnose an individual, or demonstrate clinical predictive performance. Any clinical use would require rigorous validation, appropriate governance, and qualified medical review.
